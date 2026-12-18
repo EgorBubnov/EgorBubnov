@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Egor Bubnov — Python, backend и базы данных">
+<img src="./skyline.svg" width="100%" alt="Egor Bubnov — Python, backend и базы данных">
 
 ## [Uptime Monitor ↗](https://github.com/EgorBubnov/uptime-monitor)
 
